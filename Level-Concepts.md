@@ -3,4 +3,4 @@ The idea I had for my level was rooted in the fact that I wanted something that 
 ![](https://media.discordapp.net/attachments/819692505700106280/840081161438232577/Untitled-1.png)
 
 Here is an image of an early concept for the general look of the game, from this stage in the process.
-When I presented my idea to the others in class the feedback was generally positive, though there was a little confusion as to the actual genre of what the game would be (though that was down to me not explaining it properly).
+The game would be segmented into little pieces that would make the individual levels, colored differently depending on segment, like blue for the picture above. When I presented my idea to the others in class the feedback was generally positive, though there was a little confusion as to the actual genre of what the game would be (though that was down to me not explaining it properly).
