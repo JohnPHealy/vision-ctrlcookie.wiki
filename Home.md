@@ -1,5 +1,7 @@
+Jadwiga Walkowiak C20392591 
+
 Use W and D to walk, and S to interact.
-https://iagababa.itch.io/vision
+https://iagababa.itch.io/vision 
 
 A small platformer game inspired by a Flash game that I played countless times when I was younger. It has since been lost to me, due to both the death of Flash and my inability to remember it's title, but the vibes are timeless.
 
