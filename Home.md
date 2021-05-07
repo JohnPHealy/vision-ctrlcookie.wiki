@@ -10,5 +10,7 @@ CREDITS:
 All art assets are made by me
 
 Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
+
 Attribution-NonCommercial 3.0: https://creativecommons.org/licenses/by-nc/3.0/
+
 CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
